@@ -1,5 +1,7 @@
 # Mansik Santulan — Mental Health Score Prediction
 
+<p align="center"><a href="https://mental-health-scoreprediction-1.onrender.com/"><strong>🌐 Live Demo</strong></a> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/mental_health_scoreprediction"><strong>💻 Source Code</strong></a></p>
+
 A machine-learning project that estimates a mental-health score from student lifestyle and social-media usage information. The repository includes a trained model, a FastAPI prediction endpoint, and a simple web interface.
 
 > **Important:** This is an educational prediction project, not a medical or clinical assessment tool. Its output must not be used as a diagnosis or as a substitute for professional support.
